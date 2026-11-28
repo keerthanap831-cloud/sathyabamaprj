@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendWise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>💰 SpendWise</h1><button id="theme">🌙</button></header>
+<main>
+  <div class="totals">
+    <div class="c1">Income<b id="inc">₹0</b></div>
+    <div class="c2">Expense<b id="exp">₹0</b></div>
+    <div class="c3">Balance<b id="bal">₹0</b></div>
+  </div>
+
+  <section class="card">
+    <h2>🎯 Monthly Budget</h2>
+    <div class="row"><input id="budget" type="number" placeholder="Limit ₹"><button id="setBudget">Set</button></div>
+    <div class="track"><div id="bar"></div></div>
+    <p id="bmsg"></p>
+  </section>
+
+  <section class="card">
+    <h2 id="ftitle">➕ Add Transaction</h2>
+    <form id="form">
+      <select id="type"><option value="income">Income</option><option value="expense" selected>Expense</option></select>
+      <input id="amount" type="number" placeholder="Amount" required>
+      <select id="cat"></select>
+      <input id="date" type="date" required>
+      <input id="note" placeholder="Note (eg: Lunch biryani)">
+      <button id="save">Add</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>🏷️ Price Guide</h2>
+    <div class="tabs" id="tabs"></div>
+    <ul id="prices"></ul>
+  </section>
+
+  <section class="card">
+    <h2>📊 Expense Chart</h2>
+    <div class="chart"><div id="pie"></div><ul id="legend"></ul></div>
+  </section>
+
+  <section class="card">
+    <h2>📋 Transactions</h2>
+    <div class="filters">
+      <input id="search" placeholder="🔍 Search">
+      <input id="fmonth" type="month">
+      <select id="fcat"><option value="">All</option></select>
+      <button id="csv">⬇ CSV</button>
+    </div>
+    <ul id="list"></ul>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

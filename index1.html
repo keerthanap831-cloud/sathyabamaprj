@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Java Full Stack Training</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #F3F5F9;
+            color: #263449;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+        }
+
+        .header {
+            background: #142D4E;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-bottom: 5px solid #D6B56D;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            object-fit: contain;
+            margin-bottom: 12px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header h3 {
+            color: #D6B56D;
+            font-size: 20px;
+        }
+
+        .training {
+            text-align: center;
+            padding: 30px;
+            background: #E9EFF7;
+        }
+
+        .training h2 {
+            color: #142D4E;
+            font-size: 30px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .training p {
+            color: #A47C35;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .main {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .section {
+            background: #F5F7FA;
+            border-left: 5px solid #D6B56D;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 8px;
+        }
+
+        .section h2 {
+            color: #142D4E;
+            margin-bottom: 18px;
+            font-size: 21px;
+            border-bottom: 2px solid #D6B56D;
+            padding-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .course-title {
+            text-align: center;
+            color: #142D4E;
+            font-size: 26px;
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #D6B56D;
+        }
+
+        .course-card {
+            background: white;
+            border: 1px solid #DCE3ED;
+            border-top: 4px solid #142D4E;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(20,45,78,0.07);
+        }
+
+        .course-card h3 {
+            color: #A47C35;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .footer {
+            background: #142D4E;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-top: 4px solid #D6B56D;
+            letter-spacing: 1px;
+        }
+
+        @media(max-width: 700px) {
+            .main {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .training h2 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="logo.jpeg" class="logo" alt="College Logo">
+
+        <h1>Sathyabama Institute of Science and Technology</h1>
+
+        <h3>SPDR Campus</h3>
+    </div>
+
+    <div class="training">
+        <h2>JAVA FULL STACK TRAINING</h2>
+        <p>BY STELLAR ACADEMY</p>
+    </div>
+
+    <div class="main">
+
+        <div class="sidebar">
+
+            <div class="section">
+                <h2>Departments</h2>
+                <ul>
+                    <li>Computer Science Engineering (CSE)</li>
+                    <li>Electronics and Communication Engineering (ECE)</li>
+                    <li>Information Technology (IT)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Session Timings</h2>
+                <ul>
+                    <li>Morning: 9:00 AM - 11:00 AM</li>
+                    <li>Break: 11:00 AM - 11:15 AM</li>
+                    <li>Afternoon: 11:15 AM - 1:00 PM</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="courses">
+
+            <h2 class="course-title">COURSE CONTENT</h2>
+
+            <div class="course-card">
+                <h3>CSE - Computer Science</h3>
+                <ul>
+                    <li>HTML & CSS</li>
+                    <li>JavaScript</li>
+                    <li>Java Programming</li>
+                    <li>Database Management</li>
+                    <li>Data Structures</li>
+                    <li>Full Stack Web Development</li>
+                </ul>
+            </div>
+
+            <div class="course-card">
+                <h3>ECE - Electronics</h3>
+                <ul>
+                    <li>Digital Electronics</li>
+                    <li>Microprocessors</li>
+                    <li>Embedded Systems</li>
+                    <li>Communication Systems</li>
+                    <li>Internet of Things (IoT)</li>
+                    <li>VLSI Fundamentals</li>
+                </ul>
+            </div>
+
+            <div class="course-card">
+                <h3>IT - Information Technology</h3>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Python Programming</li>
+                    <li>Data Structures</li>
+                    <li>Database Management</li>
+                    <li>Cloud Computing</li>
+                    <li>Cybersecurity Basics</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        JAVA FULL STACK TRAINING PROGRAMME
+    </div>
+
+</div>
+
+</body>
+</html>
